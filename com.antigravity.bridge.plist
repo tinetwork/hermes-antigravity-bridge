@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.antigravity.bridge</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>{PYTHON_PATH}</string>
+        <string>-u</string>
+        <string>{BRIDGE_SCRIPT_PATH}</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/Users/martinramos</string>
+        <key>USER</key>
+        <string>martinramos</string>
+        <key>LOGNAME</key>
+        <string>martinramos</string>
+        <key>PATH</key>
+        <string>/Users/martinramos/.gemini/antigravity/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>{LOG_PATH}</string>
+    <key>StandardErrorPath</key>
+    <string>{ERR_PATH}</string>
+</dict>
+</plist>
